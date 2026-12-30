@@ -13,8 +13,9 @@ Status: rewritten 2026-12-29, not rendered. OpenEvidence 2026-12-29: verse
 verse 1 correct, with the caveat that "down and in" is the muscle's job,
 while the palsied eye sits high. Ruling in `oe_closed_log.md`. After the
 ruling: verse 1 now puts the muscle's job in line 4 and the palsied eye
-("rides high") in line 5, and verse 2 lines 6 and 8 are our wording. Both
-are back with OpenEvidence (questions 38 and 39 in `oe_questions.md`).
+("rides high") in line 5, and verse 2 lines 6 and 8 are our wording.
+OpenEvidence 2026-12-30: both correct as sung. All three verses are now
+checked in their current wording.
 Style is Claude's pick, untried in Suno: a different genre from song 1 so the two tunes do not cue each
 other.
 

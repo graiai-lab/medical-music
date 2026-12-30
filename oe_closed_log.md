@@ -125,3 +125,53 @@ Correct as sung, with OE's side notes:
   deviation; vagal supply to the gut ends near the splenic flexure.
 - 34 CN XI: posterior triangle injury usually spares sternocleidomastoid;
   OE: head turning may be normal despite a dropped shoulder.
+
+## 2026-12-30, cranial nerves follow-up (36-40), 5 questions
+
+OpenEvidence: all five verses correct as sung, no line changed. These were
+the lines it had not seen in their current wording (nerves I, III, IV, V,
+XII). Uncited points rest on standard anatomy and examination teaching.
+Every clinical statement in this section is OE's, reported, not ours.
+
+- 36 CN I (cranial_nerves_1 v1): correct. Coup-contrecoup movement shears
+  the filaments at the cribriform plate; a frontal or an occipital blow
+  can do it. Most people with anosmia lose flavour with basic taste intact.
+  Head trauma is a partial exception: measured taste deficits in 19% of one
+  post-traumatic series and 53.6% of patients with post-traumatic smell
+  loss in another. Test taste; do not assume it is spared.
+- 37 CN III (cranial_nerves_1 v3): correct, and "blown or not: scan
+  tonight" is the right rule. OE's answer to the direct question: no acute
+  isolated third nerve palsy in an adult makes same-day vascular imaging
+  the wrong advice. Nearest exception: complete ptosis, complete motor loss
+  and a truly normal pupil, where aneurysm is extremely rare and older
+  teaching allowed close observation with glucose and ESR; Newman and
+  Biousse (JAMA Ophthalmology 2017) still advise CT/CTA or MRI/MRA for all
+  isolated third nerve palsies. "Down and out" with ptosis is a complete
+  palsy; a partial one is subtler and still needs imaging. Choice of scan,
+  ACR 2018: MRI head with attention to the cranial nerves for isolated
+  pupil-sparing palsy, MRA added to cover aneurysm, CTA first if MRI would
+  delay. A clear angiogram is not the end: over 50, check ESR, CRP and
+  platelets for giant cell arteritis and start steroids on high suspicion
+  without waiting for biopsy; with acute headache suspect pituitary
+  apoplexy, which CT can miss, and request MRI with sellar views.
+- 38 CN IV (cranial_nerves_2 v1): correct. "Down, in: a nose-tip peek" is a
+  fair description of the gaze position that tests the muscle. The muscle
+  does not pull the eye inward: primary action intorsion, secondary action
+  depression of the adducted eye. In a palsy the affected eye is
+  hypertropic and diplopia worsens on downgaze and on gaze away from the
+  affected side. Tilt usually away from the lesion; up to 3.4% towards it.
+- 39 CN V (cranial_nerves_2 v2): correct. V3 supplies the muscles of
+  mastication. Corneal reflex: V1 afferent, VII efferent. Touching one
+  cornea should close both eyes; watch both to tell V1 from VII.
+- 40 CN XII (cranial_nerves_4 v3): correct. Nuclear and infranuclear
+  lesions give ipsilateral deviation, atrophy and fasciculation; a
+  unilateral supranuclear lesion may push the tongue to the side opposite
+  the lesion. Nuclear lesions usually bring other brainstem signs and are
+  often bilateral, the two nuclei lying close together. Wasting takes weeks
+  to appear; its absence does not exclude a fresh lower motor neuron
+  lesion. Look for fasciculation with the tongue at rest in the mouth; a
+  protruded tongue often quivers normally. At rest the tongue deviates to
+  the healthy side, the reverse of protrusion (Yu et al, Muscle & Nerve
+  2016). Not to miss: acute isolated CN XII palsy can be an internal
+  carotid dissection; most hypoglossal palsies are from neoplasm at the
+  hypoglossal canal (ACR 2022).

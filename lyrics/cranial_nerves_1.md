@@ -20,8 +20,8 @@ Status: rewritten 2026-12-29, not rendered. OpenEvidence 2026-12-29: verse
 verse 3 correct, with the caveat that a normal pupil does not exclude an
 aneurysm. Ruling in `oe_closed_log.md`. After the ruling: verse 1 lines
 5-6 are our wording, and verse 3 line 8 was changed again so a normal
-pupil does not read as safe. Both are back with OpenEvidence (questions
-36 and 37 in `oe_questions.md`).
+pupil does not read as safe. OpenEvidence 2026-12-30: both correct as
+sung. All three verses are now checked in their current wording.
 
 Style:
 
