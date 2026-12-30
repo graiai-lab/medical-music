@@ -1,17 +1,27 @@
-# Cranial Nerves 3: Seven to Nine
+# Cranial Nerves 3: Nine to Twelve
 
-Anatomy set, song 3 of 4 (VII facial, VIII vestibulocochlear, IX
-glossopharyngeal). Format as in `cranial_nerves_1.md`: one nerve per verse,
-name at line 1 and line 5, opening named in full at line 3.
+Anatomy set, song 3 of 3 (IX glossopharyngeal, X vagus, XI accessory, XII hypoglossal). Grouped by brainstem level,
+as OpenEvidence advised 2026-12-30. All four belong to the medulla; the spinal root of XI comes from the
+upper cervical cord.
 
-Verse 2 line 3, "Internal acoustic meatus", is nine syllables and ends on a
-weak one: an accepted break of the meter rule, for the sake of the full
-name. "The jugular foramen out" is the same line in IX, X and XI.
+Format, set by Grey 2026-12-29: ONE nerve per verse. The nerve's name opens
+line 1 and opens line 5 again. Lines 1-4 are the core pass (name, job,
+opening in the skull, named in full). Lines 5-8 are the clinical pass
+(name, one bedside sign). Either half can be sung alone.
 
-Status: rewritten 2026-12-29, not rendered. OpenEvidence 2026-12-29: verse
-1 changed (a weak forehead can also be the pons); verse 2 correct with
-caveats; verse 3 correct as sung. Ruling in `oe_closed_log.md`. Style is
-Claude's pick, untried in Suno.
+Tune for singing it yourself: Amazing Grace, one pass of the tune per half
+verse, the same tune for all twelve nerves (Claude's pick; any tune in
+common meter fits). Practice sheet: `practice/cranial_nerves.md`, built by
+`tool/practice_sheet.py`.
+
+Lines that break the meter rule on purpose, for the full name: "Superior
+orbital fissure" (weak ending; eight only with "superior" as three
+syllables) and "Internal acoustic meatus" (nine).
+
+Status: every verse is checked by OpenEvidence in its current wording
+(rulings of 2026-12-29 and 2026-12-30 in `oe_closed_log.md`). The Suno
+style below is Claude's pick; only song 1's bluegrass line has been
+rendered, and that was with the earlier grouping (I to III).
 
 Style:
 
@@ -20,26 +30,6 @@ Style:
     syllable per note, vocals every bar, consistent full-band energy
 
 [Verse 1]
-The facial nerve, the seventh, moves
-the face, and front tongue's taste
-Stylomastoid foramen out
-behind the ear it's placed
-The facial nerve: now check the brow
-the wrinkles tell you where
-The forehead spared: above the pons
-all weak: the nerve, or there
-
-[Verse 2]
-Vestibulocochlear, eight
-it hears and keeps you straight
-Internal acoustic meatus
-with seven through the gate
-Vestibulocochlear down:
-the hearing drops one side
-It rings, the room spins, walking veers
-so image deep inside
-
-[Verse 3]
 Glossopharyngeal is nine
 back third of tongue, and throat
 The jugular foramen out
@@ -48,5 +38,35 @@ Glossopharyngeal: the gag
 it feels it, that's its part
 The vagus lifts the palate up
 so touch each side apart
+
+[Verse 2]
+The vagus nerve is number ten
+it wanders, long and far
+The jugular foramen out
+to where the organs are
+The vagus lifts the palate up
+and gives the voice its sound
+Uvula pulls to the good side
+a hoarse voice will be found
+
+[Verse 3]
+Accessory, eleven, shrugs
+and turns the head away
+The jugular foramen out
+with nine and ten, same way
+Accessory lost: shoulder drops
+the arm won't lift up high
+It's often cut in neck node work
+so find the scar nearby
+
+[Verse 4]
+Hypoglossal is number twelve
+it moves the tongue alone
+The hypoglossal canal out
+a channel of its own
+Hypoglossal: stick out the tongue
+it leans to the weak side
+That half is wasted, rippling, thin
+medulla, nerve: implied
 
 [End]

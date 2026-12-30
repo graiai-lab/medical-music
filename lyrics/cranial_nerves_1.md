@@ -1,27 +1,26 @@
-# Cranial Nerves 1: One to Three
+# Cranial Nerves 1: One to Four
 
-Anatomy set, song 1 of 4 (I olfactory, II optic, III oculomotor). The
-control experiment for the chemo set: same 8-6-8-6 meter, but vocabulary
-Grey already knows.
+Anatomy set, song 1 of 3 (I olfactory, II optic, III oculomotor, IV trochlear). Grouped by brainstem level,
+as OpenEvidence advised 2026-12-30. I and II belong to the forebrain; III and IV leave the midbrain.
 
-Format, set by Grey 2026-12-29 after reading the two-nerves-per-verse
-draft: ONE nerve per verse. The nerve's name opens line 1 and opens line 5
-again, so either half of a verse says which nerve it is about. The opening
-in the skull is named in full in line 3. Lines 1-4: name, job, opening.
-Lines 5-8: name, bedside sign. Three verses per song (Wallace 1994).
+Format, set by Grey 2026-12-29: ONE nerve per verse. The nerve's name opens
+line 1 and opens line 5 again. Lines 1-4 are the core pass (name, job,
+opening in the skull, named in full). Lines 5-8 are the clinical pass
+(name, one bedside sign). Either half can be sung alone.
 
-Line 3 "Superior orbital fissure" is the same words in every verse whose
-nerve uses that opening (III, IV, V, VI). It ends on a weak syllable and
-fits eight only with "superior" sung as three (su-PEER-yor): an accepted
-break of the meter rule, for the sake of the full name.
+Tune for singing it yourself: Amazing Grace, one pass of the tune per half
+verse, the same tune for all twelve nerves (Claude's pick; any tune in
+common meter fits). Practice sheet: `practice/cranial_nerves.md`, built by
+`tool/practice_sheet.py`.
 
-Status: rewritten 2026-12-29, not rendered. OpenEvidence 2026-12-29: verse
-1 changed (the blow can be frontal or occipital); verse 2 correct as sung;
-verse 3 correct, with the caveat that a normal pupil does not exclude an
-aneurysm. Ruling in `oe_closed_log.md`. After the ruling: verse 1 lines
-5-6 are our wording, and verse 3 line 8 was changed again so a normal
-pupil does not read as safe. OpenEvidence 2026-12-30: both correct as
-sung. All three verses are now checked in their current wording.
+Lines that break the meter rule on purpose, for the full name: "Superior
+orbital fissure" (weak ending; eight only with "superior" as three
+syllables) and "Internal acoustic meatus" (nine).
+
+Status: every verse is checked by OpenEvidence in its current wording
+(rulings of 2026-12-29 and 2026-12-30 in `oe_closed_log.md`). The Suno
+style below is Claude's pick; only song 1's bluegrass line has been
+rendered, and that was with the earlier grouping (I to III).
 
 Style:
 
@@ -58,5 +57,15 @@ Oculomotor lifts the lid
 and pulls the pupil tight
 Third palsy: down and out, lid drooped
 blown or not: scan tonight
+
+[Verse 4]
+The trochlear is number four
+the superior oblique
+Superior orbital fissure
+down, in: a nose-tip peek
+Trochlear out: the eye rides high
+so stairs are seen as two
+They tilt the head the other way
+to bring one back in view
 
 [End]

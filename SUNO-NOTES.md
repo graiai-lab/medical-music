@@ -269,3 +269,41 @@ Claude's reading, not sourced: our verses are in common meter, which fits
 tunes Grey already knows (Amazing Grace and many hymns). A familiar tune
 sung by Grey himself is the format the evidence favours most, and Suno's
 tune is unfamiliar by construction. Untested here.
+
+## Three songs of four, one tune, practice sheet (2026-12-30)
+
+Grey pasted OpenEvidence's design advice. Points taken: group the nerves
+by brainstem level (I-IV, V-VIII, IX-XII); learn the core half of each
+verse first and add the clinical half later; a tune already known; sing it
+yourself; speak the words before singing; self-test from memory; quiz out
+of order; check the next day, at 1 week, 3 weeks and 2 months. Its tempo
+figure (80-100 BPM) is its own estimate.
+
+Its citations checked against PubMed abstracts: 19 looked up, 16 support
+the sentence they are attached to. Three do not: Chiang & Rich 2026 (monkey
+prefrontal chunking, cited for "about four items"); Haginoya 2026 (police
+interview training, cited for "relearning is easier", and it found no
+difference in relearning savings); Rajan & Pandit 2022 (interactive module
+vs web page, cited for clinical cases). Huffman & Hahn 2017 is not in
+PubMed and was not read.
+
+Grey's two objections, and what was done:
+- "nerves often group together in a way that doesn't automatically make
+  sense", with the eye nerves as his example. Number order stays as the
+  spine; cross-cutting groups go on the quiz card as cold questions
+  (`practice/cranial_nerves_quiz.md`).
+- The three suggested tunes "seem kind of random too... they don't really
+  go together". One tune for all twelve: Amazing Grace, one pass per half
+  verse. Claude's pick; Wallace 1994 (via the systematic review) supports
+  one repeated melody; nothing found tests one tune across twelve verses.
+
+Files: lyrics regrouped into `cranial_nerves_1.md` to `_3.md`, verses
+unchanged word for word; `practice/cranial_nerves.md` built by
+`tool/practice_sheet.py`. Not verified by ear: how each line sits on the
+tune. "Oculomotor" and "Superior orbital fissure" carry their natural
+stress against the tune's beat.
+
+### Recall log, cranial nerves
+
+| date | check | group | passes sung before | recalled without the sheet | missed |
+|---|---|---|---|---|---|

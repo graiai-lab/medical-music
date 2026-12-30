@@ -11,6 +11,7 @@ then cut into annotated videos.
 | `audio/` | Suno renders (`<song>.mp3`) |
 | `align/` | word-level timestamps from forced alignment of each render |
 | `video/` | Manim scenes and rendered clips; `video/cutaways/` for sourced images with licence noted |
+| `practice/` | sing-it-yourself sheets (built by `tool/practice_sheet.py`) and quiz cards |
 
 ## Lyric rules
 
