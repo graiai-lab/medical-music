@@ -12,10 +12,11 @@ The tune is Amazing Grace (New Britain, public domain), in G, one pass per
 four lines, so an eight-line verse takes two passes. The times are the note
 grid, not a measurement of anybody singing.
 
-Each melody line has more notes than syllables: some syllables are held
-over two notes. NOTE_GROUPS says how many notes each syllable takes. A line
-with one syllable more than the tune's line gives the extra syllable the
-second note of the first two-note syllable.
+Each melody line has more notes than syllables, so some syllables are held
+over two or three notes, and a long note may be split for an extra
+syllable. tool/setting.py picks, for every line, the placement that puts
+each word's main stress on a downbeat; this script plays and shows that
+placement.
 """
 import json
 import math
@@ -26,7 +27,7 @@ import wave
 from pathlib import Path
 from typing import Dict, List, Tuple
 
-from meter_check import syllables
+from setting import best_setting
 
 ROOT = Path(__file__).resolve().parent.parent
 RATE = 44100
@@ -34,23 +35,6 @@ BPM = 80
 BEAT = 60 / BPM
 COUNT_IN_BEATS = 5          # "1 2 3 | 1 2", the tune enters on beat 3
 FREQ = {'D4': 293.66, 'E4': 329.63, 'G4': 392.00, 'A4': 440.00, 'B4': 493.88, 'D5': 587.33}
-# One pass of the tune: four lines of (pitch, beats).
-MELODY: List[List[Tuple[str, float]]] = [
-    [('D4', 1), ('G4', 2), ('B4', .5), ('G4', .5), ('B4', 2), ('A4', 1), ('G4', 2), ('E4', 1),
-     ('D4', 2)],
-    [('D4', 1), ('G4', 2), ('B4', .5), ('G4', .5), ('B4', 2), ('A4', 1), ('D5', 5)],
-    [('B4', 1), ('D5', 1.5), ('B4', .5), ('D5', .5), ('B4', .5), ('G4', 2), ('D4', 1),
-     ('E4', 1.5), ('G4', .5), ('G4', .5), ('E4', .5), ('D4', 2)],
-    [('D4', 1), ('G4', 2), ('B4', .5), ('G4', .5), ('B4', 2), ('A4', 1), ('G4', 5)],
-]
-# Notes per syllable, as the tune is sung with its own words.
-NOTE_GROUPS: List[List[int]] = [
-    [1, 1, 2, 1, 1, 1, 1, 1],
-    [1, 1, 2, 1, 1, 1],
-    [1, 2, 2, 1, 1, 2, 2, 1],
-    [1, 1, 2, 1, 1, 1],
-]
-
 
 def read_verse(path: Path, number: int) -> List[str]:
     """Return the eight lines of one verse."""
@@ -59,17 +43,6 @@ def read_verse(path: Path, number: int) -> List[str]:
     verse = lines[start + 1:start + 9]
     assert len(verse) == 8 and all(v.strip() for v in verse), verse
     return verse
-
-
-def groups_for(line: str, melody_line: int) -> List[int]:
-    """Return notes-per-syllable for this lyric line on this line of the tune."""
-    want = sum(syllables(w) for w in line.split())
-    groups = list(NOTE_GROUPS[melody_line])
-    if want == len(groups) + 1:
-        i = groups.index(2)
-        groups[i:i + 1] = [1, 1]
-    assert want == len(groups), f'"{line}": {want} syllables, tune line takes {len(groups)}'
-    return groups
 
 
 def tone(freq: float, seconds: float) -> List[float]:
@@ -101,9 +74,9 @@ def build(verse: List[str]) -> Tuple[List[float], List[Dict], List[Dict]]:
     words: List[Dict] = []
     marks: List[Dict] = []
     for li, line in enumerate(verse):
-        melody_line = li % 4
-        notes = MELODY[melody_line]
-        groups = groups_for(line, melody_line)
+        setting = best_setting(line, li % 4)
+        assert setting.groups, f'"{line}": {setting.faults}'
+        notes, groups = setting.notes, setting.groups
         # start and end time of each syllable
         spans, k = [], 0
         t = clock
@@ -116,8 +89,7 @@ def build(verse: List[str]) -> Tuple[List[float], List[Dict], List[Dict]]:
             samples += tone(FREQ[pitch], beats * BEAT)
         clock = t
         s = 0
-        for w in line.split():
-            n = syllables(w)
+        for w, n in setting.words:
             mine = spans[s:s + n]
             s += n
             if any(g > 1 for _, _, g in mine):

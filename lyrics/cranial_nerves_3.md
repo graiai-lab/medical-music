@@ -14,14 +14,19 @@ verse, the same tune for all twelve nerves (Claude's pick; any tune in
 common meter fits). Practice sheet: `practice/cranial_nerves.md`, built by
 `tool/practice_sheet.py`.
 
-Lines that break the meter rule on purpose, for the full name: "Superior
-orbital fissure" (weak ending; eight only with "superior" as three
-syllables) and "Internal acoustic meatus" (nine).
+Fit to the tune is checked by `tool/stress_check.py`: every word's main
+stress must land on a downbeat of Amazing Grace. A plain syllable count
+(`tool/meter_check.py`) is no longer the test for these songs; the opening
+lines run to nine syllables and the tune splits a long note for them.
 
 Status: every verse is checked by OpenEvidence in its current wording
 (rulings of 2026-12-29 and 2026-12-30 in `oe_closed_log.md`). The Suno
 style below is Claude's pick; only song 1's bluegrass line has been
 rendered, and that was with the earlier grouping (I to III).
+
+Six lines across the three songs were reworded on 2026-12-30 for stress
+(a leading "The", or word order); no clinical claim changed, and they were
+not sent back to OpenEvidence.
 
 Style:
 
@@ -46,7 +51,7 @@ The jugular foramen out
 to where the organs are
 The vagus lifts the palate up
 and gives the voice its sound
-Uvula pulls to the good side
+The uvula pulls to the good side
 a hoarse voice will be found
 
 [Verse 3]
@@ -60,11 +65,11 @@ It's often cut in neck node work
 so find the scar nearby
 
 [Verse 4]
-Hypoglossal is number twelve
+The hypoglossal, number twelve
 it moves the tongue alone
 The hypoglossal canal out
 a channel of its own
-Hypoglossal: stick out the tongue
+The hypoglossal: tongue stuck out
 it leans to the weak side
 That half is wasted, rippling, thin
 medulla, nerve: implied

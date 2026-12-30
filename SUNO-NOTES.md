@@ -319,3 +319,30 @@ synthesised at 80 BPM with a count-in, the words appearing on their notes,
 words that hold over two notes underlined. Built for group 1 (four
 videos in `video/renders/`). Not heard by anyone yet; the melody was
 written out from its solfege, not checked against a score.
+
+## Stress, not syllable count, was the misfit (2026-12-30)
+
+Grey after playing the guide: "Are you sure you matched syllables? it
+still seems pretty forced". Measured with the CMU pronouncing dictionary
+(nltk) plus a table for the anatomy words it lacks:
+
+- Syllable counts: the dictionary and our counter disagreed on 2 words in
+  96 lines (superior, rippling). Counts were not the problem.
+- Stress had never been checked; `meter_check.py` says so in its header.
+  Against a strict iambic reading, 22 of 96 lines had a hard fault.
+  Allowing the tune's own two-note holds, 12 of 96. The nerve names
+  themselves were the offenders: Hypoglossal, Trochlear and Uvula opening
+  a line on a stressed syllable where the tune has a pickup; Superior
+  orbital fissure, Internal acoustic meatus, Stylomastoid foramen.
+- Fix, two parts. `tool/setting.py` now searches every way of sharing a
+  tune line's notes among the syllables, lets a long note split for an
+  extra syllable, and keeps the placement with each main stress on a
+  downbeat. Six lines were reworded (a leading "The", or word order).
+  Result: 0 of 96 lines with a hard fault. 20 lines still put an
+  unstressed syllable of a long word on a downbeat ("weak"), mostly the
+  nerve names.
+- `tool/stress_check.py` is the gate for the cranial songs from here on.
+  The guide videos for group 1 are rebuilt on the new placement.
+
+Limits: stress on paper, first dictionary pronunciation, one-syllable
+words treated as free. Nobody has heard the new placement yet.

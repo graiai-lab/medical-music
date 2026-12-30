@@ -79,13 +79,13 @@ Clinical:
 Core:
 
 > The trochlear is number four  
-> the superior oblique  
+> superior oblique  
 > Superior orbital fissure  
 > down, in: a nose-tip peek  
 
 Clinical:
 
-> Trochlear out: the eye rides high  
+> The trochlear out: eye rides high  
 > so stairs are seen as two  
 > They tilt the head the other way  
 > to bring one back in view  
@@ -130,7 +130,7 @@ Core:
 
 > The facial nerve, the seventh, moves  
 > the face, and front tongue's taste  
-> Stylomastoid foramen out  
+> The stylomastoid foramen  
 > behind the ear it's placed  
 
 Clinical:
@@ -187,7 +187,7 @@ Clinical:
 
 > The vagus lifts the palate up  
 > and gives the voice its sound  
-> Uvula pulls to the good side  
+> The uvula pulls to the good side  
 > a hoarse voice will be found  
 
 ### XI
@@ -210,14 +210,14 @@ Clinical:
 
 Core:
 
-> Hypoglossal is number twelve  
+> The hypoglossal, number twelve  
 > it moves the tongue alone  
 > The hypoglossal canal out  
 > a channel of its own  
 
 Clinical:
 
-> Hypoglossal: stick out the tongue  
+> The hypoglossal: tongue stuck out  
 > it leans to the weak side  
 > That half is wasted, rippling, thin  
 > medulla, nerve: implied  

@@ -13,14 +13,19 @@ verse, the same tune for all twelve nerves (Claude's pick; any tune in
 common meter fits). Practice sheet: `practice/cranial_nerves.md`, built by
 `tool/practice_sheet.py`.
 
-Lines that break the meter rule on purpose, for the full name: "Superior
-orbital fissure" (weak ending; eight only with "superior" as three
-syllables) and "Internal acoustic meatus" (nine).
+Fit to the tune is checked by `tool/stress_check.py`: every word's main
+stress must land on a downbeat of Amazing Grace. A plain syllable count
+(`tool/meter_check.py`) is no longer the test for these songs; the opening
+lines run to nine syllables and the tune splits a long note for them.
 
 Status: every verse is checked by OpenEvidence in its current wording
 (rulings of 2026-12-29 and 2026-12-30 in `oe_closed_log.md`). The Suno
 style below is Claude's pick; only song 1's bluegrass line has been
 rendered, and that was with the earlier grouping (I to III).
+
+Six lines across the three songs were reworded on 2026-12-30 for stress
+(a leading "The", or word order); no clinical claim changed, and they were
+not sent back to OpenEvidence.
 
 Style:
 
@@ -60,10 +65,10 @@ blown or not: scan tonight
 
 [Verse 4]
 The trochlear is number four
-the superior oblique
+superior oblique
 Superior orbital fissure
 down, in: a nose-tip peek
-Trochlear out: the eye rides high
+The trochlear out: eye rides high
 so stairs are seen as two
 They tilt the head the other way
 to bring one back in view

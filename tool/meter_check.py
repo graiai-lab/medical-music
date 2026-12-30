@@ -42,7 +42,7 @@ OVERRIDE = {
     "typhlitis": 3, "neutrophils": 3, "sagittal": 3, "diarrhea": 4, "lipase": 2,
     "bili": 2, "steroids": 2, "steroid": 2, "biopsy": 3, "fever": 2, "atropine": 3,
     "sinus": 2, "headache's": 2, "imaged": 2, "given": 2, "liver's": 2, "jaundice": 2,
-    "vestibulocochlear": 7, "cornea": 3, "superior": 3, "oblique": 2, "foramen": 3,
+    "vestibulocochlear": 7, "cornea": 3, "superior": 4, "oblique": 2, "foramen": 3,
     # -red where the e is sounded; every other -red word (spared, fired) drops it
     "hundred": 2, "sacred": 2, "hatred": 2, "kindred": 2,
 }
