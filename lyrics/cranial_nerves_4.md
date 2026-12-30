@@ -6,7 +6,9 @@ as in `cranial_nerves_1.md`: one nerve per verse, name at line 1 and line
 
 Status: rewritten 2026-12-29, not rendered. OpenEvidence 2026-12-29: verse
 3 changed (wasting and fasciculation fit the medulla as well as the
-nerve); verses 1 and 2 correct as sung. Ruling in `oe_closed_log.md`. Style is Claude's pick, untried
+nerve); verses 1 and 2 correct as sung. Ruling in `oe_closed_log.md`.
+Verse 3 line 8 is our wording of that ruling and is back with
+OpenEvidence (question 40 in `oe_questions.md`). Style is Claude's pick, untried
 in Suno.
 
 Style:

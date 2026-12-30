@@ -11,8 +11,11 @@ the trigeminal (rotundum, ovale).
 Status: rewritten 2026-12-29, not rendered. OpenEvidence 2026-12-29: verse
 2 changed (an absent blink can be five or seven); verse 3 correct as sung;
 verse 1 correct, with the caveat that "down and in" is the muscle's job,
-while the palsied eye sits high. Ruling in `oe_closed_log.md`. Style is Claude's pick, untried
-in Suno: a different genre from song 1 so the two tunes do not cue each
+while the palsied eye sits high. Ruling in `oe_closed_log.md`. After the
+ruling: verse 1 now puts the muscle's job in line 4 and the palsied eye
+("rides high") in line 5, and verse 2 lines 6 and 8 are our wording. Both
+are back with OpenEvidence (questions 38 and 39 in `oe_questions.md`).
+Style is Claude's pick, untried in Suno: a different genre from song 1 so the two tunes do not cue each
 other.
 
 Style:
@@ -25,8 +28,8 @@ Style:
 The trochlear is number four
 the superior oblique
 Superior orbital fissure
-the gap it has to seek
-The trochlear: eye down and in
+down, in: a nose-tip peek
+Trochlear out: the eye rides high
 so stairs are seen as two
 They tilt the head the other way
 to bring one back in view

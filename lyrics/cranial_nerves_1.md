@@ -18,7 +18,10 @@ break of the meter rule, for the sake of the full name.
 Status: rewritten 2026-12-29, not rendered. OpenEvidence 2026-12-29: verse
 1 changed (the blow can be frontal or occipital); verse 2 correct as sung;
 verse 3 correct, with the caveat that a normal pupil does not exclude an
-aneurysm. Ruling in `oe_closed_log.md`.
+aneurysm. Ruling in `oe_closed_log.md`. After the ruling: verse 1 lines
+5-6 are our wording, and verse 3 line 8 was changed again so a normal
+pupil does not read as safe. Both are back with OpenEvidence (questions
+36 and 37 in `oe_questions.md`).
 
 Style:
 
@@ -54,6 +57,6 @@ is where it passes by
 Oculomotor lifts the lid
 and pulls the pupil tight
 Third palsy: down and out, lid drooped
-a blown one: scan tonight
+blown or not: scan tonight
 
 [End]

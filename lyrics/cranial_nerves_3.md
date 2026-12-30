@@ -10,8 +10,8 @@ name. "The jugular foramen out" is the same line in IX, X and XI.
 
 Status: rewritten 2026-12-29, not rendered. OpenEvidence 2026-12-29: verse
 1 changed (a weak forehead can also be the pons); verse 2 correct with
-caveats; verse 3 correct as sung. Ruling in `oe_closed_log.md`. Style is Claude's pick, untried
-in Suno.
+caveats; verse 3 correct as sung. Ruling in `oe_closed_log.md`. Style is
+Claude's pick, untried in Suno.
 
 Style:
 
