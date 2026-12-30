@@ -9,13 +9,16 @@ line 1 and opens line 5 again. Lines 1-4 are the core pass (name, job,
 opening in the skull, named in full). Lines 5-8 are the clinical pass
 (name, one bedside sign). Either half can be sung alone.
 
-Tune for singing it yourself: Amazing Grace, one pass of the tune per half
-verse, the same tune for all twelve nerves (Claude's pick; any tune in
-common meter fits). Practice sheet: `practice/cranial_nerves.md`, built by
+Tune for singing it yourself: Auld Lang Syne (the verse), one pass of the
+tune per half verse, the same tune for all twelve nerves. It has one note
+per syllable; Amazing Grace, tried first, needs 171 held syllables over the
+96 lines and Grey found it forced. Practice sheet: `practice/cranial_nerves.md`, built by
 `tool/practice_sheet.py`.
 
 Fit to the tune is checked by `tool/stress_check.py`: every word's main
-stress must land on a downbeat of Amazing Grace. A plain syllable count
+stress must land on a strong beat of the tune (0 hard faults on Auld Lang
+Syne and on Amazing Grace). The superior orbital fissure is sung as "The
+fissure of the orbit, high": the full term cannot be put on the beat. A plain syllable count
 (`tool/meter_check.py`) is no longer the test for these songs; the opening
 lines run to nine syllables and the tune splits a long note for them.
 
@@ -24,9 +27,9 @@ Status: every verse is checked by OpenEvidence in its current wording
 style below is Claude's pick; only song 1's bluegrass line has been
 rendered, and that was with the earlier grouping (I to III).
 
-Six lines across the three songs were reworded on 2026-12-30 for stress
-(a leading "The", or word order); no clinical claim changed, and they were
-not sent back to OpenEvidence.
+Thirteen lines across the three songs were reworded on 2026-12-30 for
+stress (a leading "The", word order, or a plainer name for an opening); no
+clinical claim changed, and they were not sent back to OpenEvidence.
 
 Style:
 
@@ -67,8 +70,8 @@ so find the scar nearby
 [Verse 4]
 The hypoglossal, number twelve
 it moves the tongue alone
-The hypoglossal canal out
-a channel of its own
+The hypoglossal's own canal
+is how it leaves the bone
 The hypoglossal: tongue stuck out
 it leans to the weak side
 That half is wasted, rippling, thin

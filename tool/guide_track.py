@@ -1,22 +1,17 @@
 """Make a sing-along guide for one verse: the tune played, the words lit on each note.
 
-    venv/bin/python tool/guide_track.py lyrics/cranial_nerves_1.md 3
+    venv/bin/python tool/guide_track.py <tune> lyrics/cranial_nerves_1.md 3
 
-Writes, for verse 3 of that song:
-  audio/guide/<song>_v<N>.wav          the melody alone, synthesised, with a count-in
-  align/guide/<song>_v<N>.json         word start and end times on the note grid
-  video/scenes/guide/<song>_v<N>.json  underline marks for words stretched over two notes
-  video/renders/<song>_v<N>_guide.mp4  the lyric video with the melody under it
+<tune> is a key of TUNES in tool/setting.py. Writes, for verse 3 of that song:
+  audio/guide/<song>_v<N>_<tune>.wav          the melody alone, synthesised, with a count-in
+  align/guide/<song>_v<N>_<tune>.json         word start and end times on the note grid
+  video/scenes/guide/<song>_v<N>_<tune>.json  underline marks for words held over two notes
+  video/renders/<song>_v<N>_<tune>.mp4        the lyric video with the melody under it
 
-The tune is Amazing Grace (New Britain, public domain), in G, one pass per
-four lines, so an eight-line verse takes two passes. The times are the note
-grid, not a measurement of anybody singing.
-
-Each melody line has more notes than syllables, so some syllables are held
-over two or three notes, and a long note may be split for an extra
-syllable. tool/setting.py picks, for every line, the placement that puts
-each word's main stress on a downbeat; this script plays and shows that
-placement.
+One pass of the tune carries four lines, so an eight-line verse takes two
+passes. The times are the note grid, not a measurement of anybody singing.
+tool/setting.py picks, for every line, the placement that puts each word's
+main stress on a strong beat; this script plays and shows that placement.
 """
 import json
 import math
@@ -27,14 +22,12 @@ import wave
 from pathlib import Path
 from typing import Dict, List, Tuple
 
-from setting import best_setting
+from setting import FREQ, TUNES, best_setting
 
 ROOT = Path(__file__).resolve().parent.parent
 RATE = 44100
-BPM = 80
-BEAT = 60 / BPM
-COUNT_IN_BEATS = 5          # "1 2 3 | 1 2", the tune enters on beat 3
-FREQ = {'D4': 293.66, 'E4': 329.63, 'G4': 392.00, 'A4': 440.00, 'B4': 493.88, 'D5': 587.33}
+BPM = {'amazing_grace': 80, 'auld_lang_syne': 96}
+
 
 def read_verse(path: Path, number: int) -> List[str]:
     """Return the eight lines of one verse."""
@@ -58,35 +51,38 @@ def tone(freq: float, seconds: float) -> List[float]:
     return out
 
 
-def click() -> List[float]:
+def click(beat: float) -> List[float]:
     """A short count-in tick, padded to one beat."""
-    n = int(BEAT * RATE)
+    n = int(beat * RATE)
     return [0.4 * math.exp(-60 * i / RATE) * math.sin(2 * math.pi * 1000 * i / RATE)
             for i in range(n)]
 
 
-def build(verse: List[str]) -> Tuple[List[float], List[Dict], List[Dict]]:
-    """Return the audio samples, the word timings and the stretch marks for a verse."""
+def build(verse: List[str], tune_name: str) -> Tuple[List[float], List[Dict], List[Dict]]:
+    """Return the audio samples, the word timings and the hold marks for a verse."""
+    tune = TUNES[tune_name]
+    beat = 60 / BPM[tune_name]
+    count_in = 2 * tune.beats_per_bar - 1       # one bar, then up to the pickup
     samples: List[float] = []
-    for _ in range(COUNT_IN_BEATS):
-        samples += click()
-    clock = COUNT_IN_BEATS * BEAT
+    for _ in range(count_in):
+        samples += click(beat)
+    clock = count_in * beat
     words: List[Dict] = []
     marks: List[Dict] = []
     for li, line in enumerate(verse):
-        setting = best_setting(line, li % 4)
+        setting = best_setting(line, li % 4, tune_name)
         assert setting.groups, f'"{line}": {setting.faults}'
         notes, groups = setting.notes, setting.groups
         # start and end time of each syllable
         spans, k = [], 0
         t = clock
         for g in groups:
-            dur = sum(b for _, b in notes[k:k + g]) * BEAT
+            dur = sum(b for _, b in notes[k:k + g]) * beat
             spans.append((t, t + dur, g))
             t += dur
             k += g
         for pitch, beats in notes:
-            samples += tone(FREQ[pitch], beats * BEAT)
+            samples += tone(FREQ[pitch], beats * beat)
         clock = t
         s = 0
         for w, n in setting.words:
@@ -95,22 +91,23 @@ def build(verse: List[str]) -> Tuple[List[float], List[Dict], List[Dict]]:
             if any(g > 1 for _, _, g in mine):
                 marks.append({'i': len(words), 'at': w, 'do': 'underline'})
             words.append({'word': w, 'line': li, 'start': round(mine[0][0], 3),
-                          'end': round(min(mine[-1][1], mine[-1][0] + 2 * BEAT), 3)})
+                          'end': round(min(mine[-1][1], mine[-1][0] + 2 * beat), 3)})
     return samples, words, marks
 
 
 def main() -> None:
     """Build the guide audio, timing, marks and video for one verse."""
-    md = Path(sys.argv[1]).resolve()
-    number = int(sys.argv[2])
-    stem = f'{md.stem}_v{number}'
+    tune_name = sys.argv[1]
+    md = Path(sys.argv[2]).resolve()
+    number = int(sys.argv[3])
+    stem = f'{md.stem}_v{number}_{tune_name}'
     verse = read_verse(md, number)
-    samples, words, marks = build(verse)
+    samples, words, marks = build(verse, tune_name)
 
     wav = ROOT / 'audio' / 'guide' / f'{stem}.wav'
     align = ROOT / 'align' / 'guide' / f'{stem}.json'
     annot = ROOT / 'video' / 'scenes' / 'guide' / f'{stem}.json'
-    mp4 = ROOT / 'video' / 'renders' / f'{stem}_guide.mp4'
+    mp4 = ROOT / 'video' / 'renders' / f'{stem}.mp4'
     for p in (wav, align, annot, mp4):
         p.parent.mkdir(parents=True, exist_ok=True)
     with wave.open(str(wav), 'wb') as fh:
@@ -120,7 +117,8 @@ def main() -> None:
         fh.writeframes(b''.join(struct.pack('<h', int(max(-1.0, min(1.0, x)) * 32767))
                                 for x in samples))
     align.write_text(json.dumps({
-        'source': f'note grid of Amazing Grace at {BPM} BPM; not a measurement of singing',
+        'source': f'note grid of {TUNES[tune_name].title} at {BPM[tune_name]} BPM; '
+                  'not a measurement of singing',
         'words': words}, indent=1) + '\n')
     annot.write_text(json.dumps(marks, indent=1) + '\n')
     print(f'{stem}: {len(words)} words, {len(marks)} stretched, {len(samples) / RATE:.1f} s',

@@ -15,7 +15,7 @@ from typing import List
 ROOT = Path(__file__).resolve().parent.parent
 LYRICS = ROOT / 'lyrics'
 OUT = ROOT / 'practice' / 'cranial_nerves.md'
-TUNE = 'Amazing Grace'
+TUNE = 'Auld Lang Syne (the verse)'
 NUMERALS = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII']
 # A word that must appear in line 1 of each verse, in order: proof the files are in order.
 NAMES = ['Olfactory', 'optic', 'Oculomotor', 'trochlear', 'Trigeminal', 'Abducens',

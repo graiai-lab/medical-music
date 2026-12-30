@@ -3,7 +3,7 @@
 Built by `tool/practice_sheet.py` from `lyrics/cranial_nerves_*.md`. Do not
 edit by hand.
 
-Tune: Amazing Grace. One pass of the tune carries four lines, which is half a
+Tune: Auld Lang Syne (the verse). One pass of the tune carries four lines, which is half a
 verse. The same tune serves all twelve nerves.
 
 | Step | What to do |
@@ -64,7 +64,7 @@ Core:
 
 > Oculomotor, number three  
 > moves almost all the eye  
-> Superior orbital fissure  
+> The fissure of the orbit, high  
 > is where it passes by  
 
 Clinical:
@@ -80,7 +80,7 @@ Core:
 
 > The trochlear is number four  
 > superior oblique  
-> Superior orbital fissure  
+> The fissure of the orbit, high  
 > down, in: a nose-tip peek  
 
 Clinical:
@@ -98,7 +98,7 @@ Core:
 
 > Trigeminal is number five  
 > it feels the face in three  
-> Superior orbital fissure  
+> The fissure of the orbit, high  
 > rotundum, ovale  
 
 Clinical:
@@ -114,7 +114,7 @@ Core:
 
 > Abducens is the number six  
 > it pulls the eye out wide  
-> Superior orbital fissure  
+> The fissure of the orbit, high  
 > to rectus, outer side  
 
 Clinical:
@@ -130,7 +130,7 @@ Core:
 
 > The facial nerve, the seventh, moves  
 > the face, and front tongue's taste  
-> The stylomastoid foramen  
+> The stylomastoid is its door  
 > behind the ear it's placed  
 
 Clinical:
@@ -146,7 +146,7 @@ Core:
 
 > Vestibulocochlear, eight  
 > it hears and keeps you straight  
-> Internal acoustic meatus  
+> Acoustic meatus, inner one  
 > with seven through the gate  
 
 Clinical:
@@ -212,8 +212,8 @@ Core:
 
 > The hypoglossal, number twelve  
 > it moves the tongue alone  
-> The hypoglossal canal out  
-> a channel of its own  
+> The hypoglossal's own canal  
+> is how it leaves the bone  
 
 Clinical:
 

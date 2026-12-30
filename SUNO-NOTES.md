@@ -346,3 +346,27 @@ still seems pretty forced". Measured with the CMU pronouncing dictionary
 
 Limits: stress on paper, first dictionary pronunciation, one-syllable
 words treated as free. Nobody has heard the new placement yet.
+
+## Tune changed to Auld Lang Syne (2026-12-30)
+
+Grey: "The other option is to use a different song". Measured both tunes
+with `tool/stress_check.py <tune>` over the 96 lines, after rewording:
+
+| tune | lines with a main stress off the beat | lines with a weak syllable on a beat | syllables held over 2+ notes | long notes split |
+|---|---|---|---|---|
+| Amazing Grace | 0 | 13 | 168 | 2 |
+| Auld Lang Syne (verse) | 0 | 13 | 11 | 13 |
+
+Before this round of rewording Auld Lang Syne had 7 lines with a main
+stress off the beat, all of them the lines naming an opening. Those were
+reworded to pass on both tunes: "Superior orbital fissure" became "The
+fissure of the orbit, high" (4 verses; the full term would not sit on the
+beat of a one-note-per-syllable tune); "The stylomastoid is its door";
+"Acoustic meatus, inner one"; "The hypoglossal's own canal / is how it
+leaves the bone". Thirteen lines reworded in all today, no clinical claim
+changed, none re-sent to OpenEvidence.
+
+Auld Lang Syne is the default tune (practice sheet, guides). The tune is
+the verse melody, written from its scale degrees, at 96 BPM; a verse takes
+44 s against 76 s on Amazing Grace. `tool/guide_track.py` takes the tune
+as its first argument. Not heard by anyone yet.
