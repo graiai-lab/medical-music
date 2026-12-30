@@ -210,3 +210,62 @@ was counted as one). Lungs, cardiac and gut_liver counts are identical
 before and after. Cardiac still shows three lines off meter (verses with
 "five-F.U.", "rhythm every time", "Sunitinib and sorafenib"); they were
 there before this change and are not touched.
+
+## What the literature says helps (PubMed search, 2026-12-30)
+
+Grey asked whether there is data on which songs or music help people
+remember. Searched PubMed by E-utilities: 14 queries, no result set hit its
+cap, known positive found (Racette & Peretz 2007, PMID 17645165). Abstracts
+read for 14 papers; full text read only for the systematic review, sections
+on young adults, melody, rhythm, participation, familiarity, other
+variables and conflicting results. Wallace 1994 is not in PubMed (author
+and title searches both returned 0); it is read here only through the
+review. Not searched: PsycINFO, ERIC, Google Scholar (the review itself
+searched PubMed and PsycINFO, 1970-2022).
+
+Derks-Dijkman, Schaefer, Kessels. Neuropsychol Rev 2024;34:455-477 (PMID
+37058191, PMC11166747). 37 studies. 28 reported a benefit of sung
+presentation on some aspect of memory, 9 none. A vote count, not a
+meta-analysis; no pooled effect size.
+
+- Singing along vs listening: every study with active sung rehearsal found
+  a benefit on some measure except Racette & Peretz 2007; of the
+  listening-only studies, 17 of 25 did.
+- Familiar tune: of 8 studies comparing familiar with unfamiliar melody or
+  rhythm head to head, 4 favoured familiar, 4 found no difference, none
+  favoured unfamiliar.
+- Same simple melody repeated across verses: Wallace 1994, as the review
+  reports it.
+- Rhythm alone helps: Purnell-Webb & Speelman 2008 (PMID 18712216, two
+  experiments, 100 each); Derks-Dijkman 2023 (PMID 35924747), where pitch
+  and melody cues hurt older adults and rhythm helped both age groups.
+- Rate: Kilgour 2000 (PMID 10983443), the sung advantage vanished once
+  sung and spoken durations were equal. Ludke 2014 (PMID 23860945, 60
+  adults, listen-and-repeat, Hungarian phrases) controlled rate and singing
+  still beat speaking and rhythmic speaking.
+- Slow start, better retention: Moussard 2014 (PMID 24881953; 7 healthy
+  older adults, 8 with mild Alzheimer's), no sung advantage at immediate
+  recall, an advantage at 10 minutes. Rainey & Larsen 2002, via the review:
+  no effect at first learning, fewer trials to relearn a week later.
+- Against: Racette & Peretz 2007, 36 students, an unfamiliar song, fewer
+  words recalled when singing than speaking, sung vs spoken presentation
+  made no difference. Tamminen 2017 (PMID 26712067), no recall or
+  recognition benefit for novel words. Lehmann & Seufert 2018 (PMID
+  29375429, 108 students): reading the text beat hearing it sung for
+  recall, d = 0.78.
+- Voice and backing: one group (Silverman & Schwartzberg, via the review)
+  found a male voice with piano or no accompaniment recalled best, and
+  added visuals worsened recall.
+- Length: Crowther 2020 (PMID 32057265), 493 physiology students rating 10
+  songs of 17-54 s; they preferred the shorter ones. Perception, not recall.
+- Health education: one controlled trial found, Yilmaz & Polat 2026 (PMID
+  42752859), 108 dental students, writing rap songs on peripheral nerve
+  anatomy vs conventional teaching, no difference in test scores.
+  Cirigliano 2013 (PMID 23110356) is a survey of 10 YouTube songs.
+- Genre: nothing found comparing genres or instruments for recall beyond
+  the Silverman & Schwartzberg result.
+
+Claude's reading, not sourced: our verses are in common meter, which fits
+tunes Grey already knows (Amazing Grace and many hymns). A familiar tune
+sung by Grey himself is the format the evidence favours most, and Suno's
+tune is unfamiliar by construction. Untested here.
