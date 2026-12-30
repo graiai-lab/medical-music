@@ -179,3 +179,34 @@ meter and melody. What differs from Wallace in our set is the count (7 and
 9 verses vs 3) and the method (passive listening vs recall after every
 hearing). Decision pending Grey's one-verse test: split each organ song
 into 3-verse songs, learn one at a time, recall after each play.
+
+## Anatomy turn and the one-nerve-per-verse format (2026-12-29)
+
+Grey on the chemo songs: "Those lyrics never seemed to work well for me. I
+don't know if it was the draft, or the lyrics, or the content or what, but
+I didn't really like it." The one-verse lungs test was not done. He turned
+to anatomy and read the cranial nerves draft (two nerves per verse). His
+objections to verse 2: "the fissure" does not say which fissure, and the
+lines "When down and out with drooping lid / a wide one means it's pressed"
+do not say whether they are about nerve three or four. His rule: start each
+description with the name of the nerve, so that if the verse is broken up,
+recalling the nerve first brings the rest of the lines.
+
+Format now: one nerve per verse; the name opens line 1 and line 5; the
+opening in the skull is named in full in line 3; four songs of three verses
+(`lyrics/cranial_nerves_1.md` to `_4.md`). Grey on the first verse written
+this way (nerve three): "Feels a little long, but we can try it." If length
+is still the complaint after a render, the next single change is four lines
+per nerve.
+
+Two lines break the meter rule on purpose, for the full name: "Superior
+orbital fissure" (weak ending; eight only with "superior" as three
+syllables) and "Internal acoustic meatus" (nine). Styles for songs 2 to 4
+(western swing, skiffle, zydeco) are Claude's picks, untried in Suno.
+
+Meter checker fixes the same day: -red words no longer keep a sounded e
+(spared was counted as two), -ied words no longer lose a syllable (implied
+was counted as one). Lungs, cardiac and gut_liver counts are identical
+before and after. Cardiac still shows three lines off meter (verses with
+"five-F.U.", "rhythm every time", "Sunitinib and sorafenib"); they were
+there before this change and are not touched.
