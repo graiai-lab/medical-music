@@ -5,8 +5,11 @@ verse. Verse slots chosen against the other two songs: checkpoints are
 lungs 5 and cardiac 9, so colitis is verse 1 and hepatitis verse 4;
 busulfan is lungs 7, so VOD is verse 5.
 
-Status: drafted 2026-09-17, not rendered, not checked in OpenEvidence.
-Questions 17 to 23 in `oe_questions.md`.
+Status: drafted 2026-09-17, not rendered. OpenEvidence 2026-12-29: verses
+2, 4 and 7 had a line changed (irinotecan late-diarrhoea timing; steroids
+at grade 2 only if it does not settle, biopsy optional; asparaginase
+hypersensitivity added). Verses 1, 3 and 5 correct with caveats, verse 6
+correct as sung. Ruling and caveats in `oe_closed_log.md`.
 
 Style:
 
@@ -29,8 +32,8 @@ Irinotecan hits the gut
 in two ways, fast and slow
 The early kind is cramps and sweat
 so atropine will go
-The late kind comes a week or more
-with fever and low counts
+The late kind comes in days, not hours
+so always check the counts
 High-dose loperamide at home
 admit when fever mounts
 
@@ -48,11 +51,11 @@ so page; the clock is close
 The nivo lifts the liver tests
 the A.L.T. will climb
 So rule out virus, rule out drugs
-grade two, it's steroid time
+stuck at two: steroid time
 No infliximab when they fail
 it hurts the liver more
 It's mycophenolate you add
-and biopsy for sure
+biopsy if unsure
 
 [Verse 5]
 The busulfan that preps the graft
@@ -78,7 +81,7 @@ and surgeons if they need
 Asparaginase clots the veins
 the pancreas as well
 So lipase, sugar, bili, clot
-the four that always tell
+and watch for hives that swell
 In A.L.L. the young get this
 the belly pain is true
 A sinus thrombosis can strike

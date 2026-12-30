@@ -8,8 +8,10 @@ All three nerves here use the superior orbital fissure, so line 3 is the
 same in every verse; in verse 2 it runs on into the other two openings of
 the trigeminal (rotundum, ovale).
 
-Status: rewritten 2026-12-29, not rendered, not checked in OpenEvidence
-(questions 27 to 29 in `oe_questions.md`). Style is Claude's pick, untried
+Status: rewritten 2026-12-29, not rendered. OpenEvidence 2026-12-29: verse
+2 changed (an absent blink can be five or seven); verse 3 correct as sung;
+verse 1 correct, with the caveat that "down and in" is the muscle's job,
+while the palsied eye sits high. Ruling in `oe_closed_log.md`. Style is Claude's pick, untried
 in Suno: a different genre from song 1 so the two tunes do not cue each
 other.
 
@@ -35,9 +37,9 @@ it feels the face in three
 Superior orbital fissure
 rotundum, ovale
 Trigeminal's third branch can chew
-it clamps the jaw down tight
+it bites, it grinds, it cuts
 Touch cotton to the cornea
-no blink means five's not right
+five feels it, seven shuts
 
 [Verse 3]
 Abducens is the number six

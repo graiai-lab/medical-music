@@ -15,8 +15,10 @@ nerve uses that opening (III, IV, V, VI). It ends on a weak syllable and
 fits eight only with "superior" sung as three (su-PEER-yor): an accepted
 break of the meter rule, for the sake of the full name.
 
-Status: rewritten 2026-12-29, not rendered, not checked in OpenEvidence
-(questions 24 to 26 in `oe_questions.md`).
+Status: rewritten 2026-12-29, not rendered. OpenEvidence 2026-12-29: verse
+1 changed (the blow can be frontal or occipital); verse 2 correct as sung;
+verse 3 correct, with the caveat that a normal pupil does not exclude an
+aneurysm. Ruling in `oe_closed_log.md`.
 
 Style:
 
@@ -29,8 +31,8 @@ Olfactory is number one
 the smell nerve, and it goes
 through cribriform plate's tiny holes
 the roof above the nose
-Olfactory will shear right off
-with one hard frontal blow
+Olfactory can shear right off
+from front or back, a blow
 No coffee smell, no smoke, no gas
 and flavour's first to go
 

@@ -8,8 +8,9 @@ Verse 2 line 3, "Internal acoustic meatus", is nine syllables and ends on a
 weak one: an accepted break of the meter rule, for the sake of the full
 name. "The jugular foramen out" is the same line in IX, X and XI.
 
-Status: rewritten 2026-12-29, not rendered, not checked in OpenEvidence
-(questions 30 to 32 in `oe_questions.md`). Style is Claude's pick, untried
+Status: rewritten 2026-12-29, not rendered. OpenEvidence 2026-12-29: verse
+1 changed (a weak forehead can also be the pons); verse 2 correct with
+caveats; verse 3 correct as sung. Ruling in `oe_closed_log.md`. Style is Claude's pick, untried
 in Suno.
 
 Style:
@@ -25,8 +26,8 @@ Stylomastoid foramen out
 behind the ear it's placed
 The facial nerve: now check the brow
 the wrinkles tell you where
-The forehead spared: it's in the brain
-all weak: the nerve, right there
+The forehead spared: above the pons
+all weak: the nerve, or there
 
 [Verse 2]
 Vestibulocochlear, eight

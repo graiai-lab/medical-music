@@ -4,8 +4,9 @@ Anatomy set, song 4 of 4 (X vagus, XI accessory, XII hypoglossal). Format
 as in `cranial_nerves_1.md`: one nerve per verse, name at line 1 and line
 5, opening named in full at line 3.
 
-Status: rewritten 2026-12-29, not rendered, not checked in OpenEvidence
-(questions 33 to 35 in `oe_questions.md`). Style is Claude's pick, untried
+Status: rewritten 2026-12-29, not rendered. OpenEvidence 2026-12-29: verse
+3 changed (wasting and fasciculation fit the medulla as well as the
+nerve); verses 1 and 2 correct as sung. Ruling in `oe_closed_log.md`. Style is Claude's pick, untried
 in Suno.
 
 Style:
@@ -42,6 +43,6 @@ a channel of its own
 Hypoglossal: stick out the tongue
 it leans to the weak side
 That half is wasted, rippling, thin
-the nerve, not brain, implied
+medulla, nerve: implied
 
 [End]
