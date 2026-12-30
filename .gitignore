@@ -12,3 +12,8 @@ audio/test/mfa_out/alignment_analysis.csv
 audio/*.wav
 audio/demucs/
 audio/*_vocals.wav
+
+# sing-along guides: all rebuilt by tool/guide_track.py from the lyrics
+audio/guide/
+align/guide/
+video/scenes/guide/

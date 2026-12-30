@@ -307,3 +307,15 @@ stress against the tune's beat.
 
 | date | check | group | passes sung before | recalled without the sheet | missed |
 |---|---|---|---|---|---|
+
+Grey, first try at the practice sheet (2026-12-30): "Its really hard to
+sing to the tune of amazing grace, the syllables don't match easily in my
+head, I may need to play it before I can sing it". Read from the note
+grid: the tune has more notes than syllables. Its four lines take 9, 7, 12
+and 7 notes for 8, 6, 8 and 6 syllables; line 3 holds four syllables over
+two notes each. Where those holds fall is learned with the hymn's own
+words. `tool/guide_track.py` now builds a guide per verse: the melody
+synthesised at 80 BPM with a count-in, the words appearing on their notes,
+words that hold over two notes underlined. Built for group 1 (four
+videos in `video/renders/`). Not heard by anyone yet; the melody was
+written out from its solfege, not checked against a score.

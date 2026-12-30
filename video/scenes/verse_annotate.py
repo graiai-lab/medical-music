@@ -98,7 +98,11 @@ class VerseAnnotate(Scene):
             budget = max(frame, min(0.35, nxt - clock))
             anims = [FadeIn(glyphs, shift=UP * 0.08)]
             key = w["word"].lower().strip(",.—")
-            hit = next((a for a in pending if a["at"].lower().strip(",.—") == key), None)
+            # An annotation with "i" names its word by position in the sung
+            # order (guide tracks mark repeated words); without it, by text.
+            hit = next((a for a in pending
+                        if (a["i"] == idx if "i" in a else a["at"].lower().strip(",.—") == key)),
+                       None)
             if hit:
                 pending.remove(hit)
                 anims.append(self._annotation(hit, glyphs, margin_x, used_note_ys))

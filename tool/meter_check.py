@@ -70,20 +70,26 @@ def syllables(word):
     return max(1, groups)
 
 
-path = Path(sys.argv[1])
-in_verse, verse, li, bad = False, 0, 0, 0
-for raw in path.read_text().splitlines():
-    s = raw.strip()
-    if s.startswith("[Verse"):
-        in_verse, li = True, 0; verse += 1; print(s, flush=True); continue
-    if not s:
-        in_verse = False; continue
-    if not in_verse:
-        continue
-    want = 8 if li % 2 == 0 else 6
-    n = sum(syllables(w) for w in s.split() if w != "—")
-    flag = "" if n == want else f"   <-- want {want}"
-    if flag: bad += 1
-    print(f"  {n}  {s}{flag}", flush=True)
-    li += 1
-print(f"{verse} verses, {bad} lines off meter", flush=True)
+def main() -> None:
+    """Print every verse line of the file given on the command line with its count."""
+    path = Path(sys.argv[1])
+    in_verse, verse, li, bad = False, 0, 0, 0
+    for raw in path.read_text().splitlines():
+        s = raw.strip()
+        if s.startswith("[Verse"):
+            in_verse, li = True, 0; verse += 1; print(s, flush=True); continue
+        if not s:
+            in_verse = False; continue
+        if not in_verse:
+            continue
+        want = 8 if li % 2 == 0 else 6
+        n = sum(syllables(w) for w in s.split() if w != "—")
+        flag = "" if n == want else f"   <-- want {want}"
+        if flag: bad += 1
+        print(f"  {n}  {s}{flag}", flush=True)
+        li += 1
+    print(f"{verse} verses, {bad} lines off meter", flush=True)
+
+
+if __name__ == '__main__':
+    main()
